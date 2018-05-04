@@ -22,3 +22,5 @@ If everything went okay, then new window will appear with "Crop Photo" header on
 Move image below to select part that will be visible as Navigation Bar background. You can pinch to zoom image in and out. When you will be happy with your selection, select "Done" icon in top right corner and your selection will be saved as new custom Navigation Bar background.
 
 ![Navbar Apps](https://github.com/damianpiwowarski/NavbarApps/blob/master/img/img_custom_image_3.jpg?raw=true)
+
+# Method 2 - Creating and importing image to the Navbar Apps
