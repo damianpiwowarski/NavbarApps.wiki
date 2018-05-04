@@ -41,7 +41,7 @@ Move image below to select part that will be visible as Navigation Bar backgroun
 
 You can also create your own image and then import it to the Navbar Apps. What you need is at least one image in size of your Navigation Bar in portrait orientation. How to check Navigation Bar size? The simplest way is to just to make screenshot of your device screen and then to crop it to the size of visible Navigation Bar. With that method you will get proper size as well as location of your virtual buttons, which can be useful if you want to position some graphics between buttons.
 
-If you don't want to measure your Navigation Bar and you just want some size to work on, the most popular one is 1440 × 167 px.
+If you don't want to measure your Navigation Bar and you just want some size to work on, the most popular one is 1440 × 167 px (you can download image in that size below).
 
 <br/>
 
