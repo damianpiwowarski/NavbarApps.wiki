@@ -43,6 +43,12 @@ You can also create your own image and then import it to the Navbar Apps. What y
 
 If you don't want to measure your Navigation Bar and you just want some size to work on, the most popular one is 1440 × 167 px.
 
+<br/>
+
+![Navbar Apps](https://github.com/damianpiwowarski/NavbarApps/blob/master/img/img_custom_image_4.png?raw=true)
+
+<br/>
+
 If you want the best results, you should create 3 separate images - one for portrait orientation, one for landscape and one extra image for situation when keyboard is opened (portrait mode). All in the same size, only landscape one is rotated by 90 degrees.
 
 When you have your images ready, save them and move them to the storage of your device.
