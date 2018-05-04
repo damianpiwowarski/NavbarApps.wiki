@@ -52,5 +52,5 @@ If you don't want to measure your Navigation Bar and you just want some size to 
 If you want the best results, you should create 3 separate images - one for portrait orientation, one for landscape and one extra image for situation when keyboard is opened (portrait mode). All in the same size, only landscape one is rotated by 90 degrees.
 
 When you have your images ready, save them and move them to the storage of your device.
-After that you should <a href="https://github.com/damianpiwowarski/NavbarApps/wiki/How-to-import-Custom-Image%3F">Import images to the Navbar Apps</a>.
+After that you should <a href="https://github.com/damianpiwowarski/NavbarApps/wiki/How-to-import-Custom-Image%3F">import images to the Navbar Apps</a>.
 
