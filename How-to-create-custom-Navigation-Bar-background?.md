@@ -33,7 +33,7 @@ Move image below to select part that will be visible as Navigation Bar backgroun
 
 <br/>
 
-![Navbar Apps](https://github.com/damianpiwowarski/NavbarApps/blob/master/img/img_custom_image_3.jpg?raw=true)
+![Navbar Apps](https://github.com/damianpiwowarski/NavbarApps/blob/master/img/img_custom_image_3_1.jpg?raw=true)
 
 <br/>
 
