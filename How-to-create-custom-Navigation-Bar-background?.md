@@ -38,3 +38,13 @@ Move image below to select part that will be visible as Navigation Bar backgroun
 <br/>
 
 # Method 2 - Creating and importing image to the Navbar Apps
+
+You can also create your own image and then import it to the Navbar Apps. What you need is at least one image in size of your Navigation Bar in portrait orientation. How to check Navigation Bar size? The simplest way is to just to make screenshot of your device screen and then to crop it to the size of visible Navigation Bar. With that method you will get proper size as well as location of your virtual buttons, which can be useful if you want to position some graphics between buttons.
+
+If you don't want to measure your Navigation Bar and you just want some size to work on, the most popular one is 1440 × 167 px.
+
+If you want the best results, you should create 3 separate images - one for portrait orientation, one for landscape and one extra image for situation when keyboard is opened (portrait mode). All in the same size, only landscape one is rotated by 90 degrees.
+
+When you have your images ready, save them and move them to the storage of your device.
+After that you should <a href="https://github.com/damianpiwowarski/NavbarApps/wiki/How-to-import-Custom-Image%3F">Import images to the Navbar Apps</a>.
+
