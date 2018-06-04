@@ -8,7 +8,7 @@ If you created your own Custom Images for the Navbar Apps and you want to import
 
 Remember to save your Custom Images on the device first, we will need them later.
 
-To import your own Custom Images to Navbar Apps, first you have to go to Custom Images settings inside the app. Importing option is hidden by default and to get access it, you have to tap three dots in top right corner of the app and then select "Import images without cropping option".
+To import your own Custom Images to Navbar Apps, first you have to go to Custom Images settings inside the app. Importing option is hidden by default and to get access it, you have to tap three dots in top right corner of the app and then select "Import images without cropping" option.
 
 <br/>
 
@@ -24,7 +24,7 @@ After selecting this option, window like below will open:
 
 <br/>
 
-Now, depending on images that you have created earlier, you have to mach type of image to the file saved on your device. Navbar Apps currently supports Custom Images for portrait orientation, landscape one and one extra event which is a moment, when keyboard is opened in portrait mode. 
+Now, depending on images that you have created earlier, you have to mach type of image to the file saved on your device. Navbar Apps currently supports Custom Images for portrait and landscape orientation, and one extra event which is a moment, when keyboard is opened in portrait mode. 
 
 Select plus sign next to the type and find image file on your device.
 Do the same thing with other images for other modes (if you want them to be supported).
