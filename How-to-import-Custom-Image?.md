@@ -1,4 +1,4 @@
-![Navbar Apps](https://github.com/damianpiwowarski/NavbarApps/blob/master/img/img_import_image.png?raw=true)
+![Navbar Apps](https://github.com/damianpiwowarski/NavbarApps/blob/master/img/img_import_image2.png?raw=true)
 
 <br/>
 
